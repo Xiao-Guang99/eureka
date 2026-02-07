@@ -1,0 +1,4 @@
+- task=ShadowHandGPT
+- headless=True
+- force_render=False
+- max_iterations=1500

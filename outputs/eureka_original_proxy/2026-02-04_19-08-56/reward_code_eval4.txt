@@ -1,0 +1,142 @@
+Importing module 'gym_38' (/home/changyb/zhougb/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /home/changyb/zhougb/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 2.0.0+cu117
+Device count 1
+/home/changyb/zhougb/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /home/changyb/.cache/torch_extensions/py38_cu117 as PyTorch extensions root...
+Emitting ninja build file /home/changyb/.cache/torch_extensions/py38_cu117/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module gymtorch...
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+2026-02-04 19:13:21,594 - INFO - logger - logger initialized
+<unknown>:3: DeprecationWarning: invalid escape sequence \*
+Error: FBX library failed to load - importing FBX data will not succeed. Message: No module named 'fbx'
+FBX tools must be installed from https://help.autodesk.com/view/FBX/2020/ENU/?guid=FBX_Developer_Help_scripting_with_python_fbx_installing_python_fbx_html
+/home/changyb/zhougb/projects/eureka_new/eureka/../isaacgymenvs/isaacgymenvs/train.py:75: UserWarning: 
+The version_base parameter is not specified.
+Please specify a compatability version level, or None.
+Will assume defaults for version 1.1
+  @hydra.main(config_name="config", config_path="./cfg")
+/home/changyb/anaconda3/envs/zgb-eureka/lib/python3.8/site-packages/hydra/_internal/defaults_list.py:415: UserWarning: In config: Invalid overriding of hydra/job_logging:
+Default list overrides requires 'override' keyword.
+See https://hydra.cc/docs/1.2/upgrades/1.0_to_1.1/defaults_list_override for more information.
+
+  deprecation_warning(msg)
+/home/changyb/anaconda3/envs/zgb-eureka/lib/python3.8/site-packages/hydra/_internal/hydra.py:119: UserWarning: Future Hydra versions will no longer change working directory at job runtime by default.
+See https://hydra.cc/docs/1.2/upgrades/1.1_to_1.2/changes_to_job_working_dir/ for more information.
+  ret = run_job(
+/home/changyb/anaconda3/envs/zgb-eureka/lib/python3.8/site-packages/torch/utils/tensorboard/__init__.py:4: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if not hasattr(tensorboard, "__version__") or LooseVersion(
+Setting seed: 4
+Network Directory: /home/changyb/zhougb/projects/eureka_new/eureka/outputs/eureka_original_proxy/2026-02-04_19-08-56/policy-2026-02-04_19-13-22/runs/AntGPT-2026-02-04_19-13-22/nn
+Tensorboard Directory: /home/changyb/zhougb/projects/eureka_new/eureka/outputs/eureka_original_proxy/2026-02-04_19-08-56/policy-2026-02-04_19-13-22/runs/AntGPT-2026-02-04_19-13-22/summaries
+self.seed = 4
+Started to train
+/home/changyb/anaconda3/envs/zgb-eureka/lib/python3.8/site-packages/gym/spaces/box.py:84: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  logger.warn(f"Box bound precision lowered by casting to {self.dtype}")
+[Warning] [carb.gym.plugin] useGpu is set, forcing single scene (0 subscenes)
+Not connected to PVD
++++ Using GPU PhysX
+Physics Engine: PhysX
+Physics Device: cuda:0
+GPU Pipeline: enabled
+num envs 4096 env spacing 5
+/home/changyb/zhougb/projects/eureka_new/isaacgymenvs/isaacgymenvs/tasks/antgpt.py:121: DeprecationWarning: an integer is required (got type isaacgym._bindings.linux-x86_64.gym_38.DofDriveMode).  Implicit conversion to integers using __int__ is deprecated, and may be removed in a future version of Python.
+  asset_options.default_dof_drive_mode = gymapi.DOF_MODE_NONE
+Box(-1.0, 1.0, (8,), float32) Box(-inf, inf, (60,), float32)
+current training device: cuda:0
+build mlp: 60
+RunningMeanStd:  (1,)
+RunningMeanStd:  (60,)
+fps step: 43522 fps step and policy inference: 35043 fps total: 33863 epoch: 1/500 frames: 0
+fps step: 528416 fps step and policy inference: 414148 fps total: 313372 epoch: 2/500 frames: 65536
+fps step: 293483 fps step and policy inference: 253993 fps total: 210357 epoch: 3/500 frames: 131072
+fps step: 479671 fps step and policy inference: 363895 fps total: 281542 epoch: 4/500 frames: 196608
+fps step: 481406 fps step and policy inference: 361117 fps total: 278398 epoch: 5/500 frames: 262144
+fps step: 471687 fps step and policy inference: 354380 fps total: 274504 epoch: 6/500 frames: 327680
+fps step: 489695 fps step and policy inference: 364765 fps total: 283717 epoch: 7/500 frames: 393216
+fps step: 461787 fps step and policy inference: 348955 fps total: 274038 epoch: 8/500 frames: 458752
+fps step: 468655 fps step and policy inference: 354080 fps total: 273487 epoch: 9/500 frames: 524288
+fps step: 472681 fps step and policy inference: 356293 fps total: 277121 epoch: 10/500 frames: 589824
+fps step: 487261 fps step and policy inference: 364911 fps total: 282566 epoch: 11/500 frames: 655360
+fps step: 487774 fps step and policy inference: 365328 fps total: 284398 epoch: 12/500 frames: 720896
+fps step: 496411 fps step and policy inference: 370178 fps total: 287524 epoch: 13/500 frames: 786432
+fps step: 499893 fps step and policy inference: 371654 fps total: 288379 epoch: 14/500 frames: 851968
+fps step: 500610 fps step and policy inference: 370734 fps total: 285073 epoch: 15/500 frames: 917504
+fps step: 500614 fps step and policy inference: 372219 fps total: 284001 epoch: 16/500 frames: 983040
+fps step: 482006 fps step and policy inference: 361860 fps total: 281480 epoch: 17/500 frames: 1048576
+fps step: 497665 fps step and policy inference: 370648 fps total: 285595 epoch: 18/500 frames: 1114112
+fps step: 506342 fps step and policy inference: 374623 fps total: 286782 epoch: 19/500 frames: 1179648
+fps step: 495648 fps step and policy inference: 369322 fps total: 284097 epoch: 20/500 frames: 1245184
+fps step: 494454 fps step and policy inference: 369727 fps total: 285974 epoch: 21/500 frames: 1310720
+fps step: 504161 fps step and policy inference: 374614 fps total: 291078 epoch: 22/500 frames: 1376256
+fps step: 504298 fps step and policy inference: 379255 fps total: 297577 epoch: 23/500 frames: 1441792
+fps step: 511115 fps step and policy inference: 379197 fps total: 293419 epoch: 24/500 frames: 1507328
+fps step: 510222 fps step and policy inference: 379176 fps total: 293261 epoch: 25/500 frames: 1572864
+fps step: 490234 fps step and policy inference: 366784 fps total: 290333 epoch: 26/500 frames: 1638400
+fps step: 511925 fps step and policy inference: 380319 fps total: 303778 epoch: 27/500 frames: 1703936
+fps step: 512565 fps step and policy inference: 379603 fps total: 299473 epoch: 28/500 frames: 1769472
+fps step: 488588 fps step and policy inference: 367449 fps total: 286100 epoch: 29/500 frames: 1835008
+fps step: 500925 fps step and policy inference: 373036 fps total: 290099 epoch: 30/500 frames: 1900544
+fps step: 491922 fps step and policy inference: 367784 fps total: 278923 epoch: 31/500 frames: 1966080
+fps step: 486011 fps step and policy inference: 363222 fps total: 283222 epoch: 32/500 frames: 2031616
+fps step: 480752 fps step and policy inference: 359606 fps total: 285136 epoch: 33/500 frames: 2097152
+fps step: 479768 fps step and policy inference: 361777 fps total: 284987 epoch: 34/500 frames: 2162688
+fps step: 490008 fps step and policy inference: 366906 fps total: 284610 epoch: 35/500 frames: 2228224
+fps step: 488479 fps step and policy inference: 366341 fps total: 284019 epoch: 36/500 frames: 2293760
+fps step: 482992 fps step and policy inference: 363335 fps total: 283142 epoch: 37/500 frames: 2359296
+fps step: 480753 fps step and policy inference: 361831 fps total: 281800 epoch: 38/500 frames: 2424832
+fps step: 460572 fps step and policy inference: 348735 fps total: 276723 epoch: 39/500 frames: 2490368
+fps step: 422777 fps step and policy inference: 323610 fps total: 258420 epoch: 40/500 frames: 2555904
+fps step: 427073 fps step and policy inference: 325117 fps total: 263579 epoch: 41/500 frames: 2621440
+fps step: 423228 fps step and policy inference: 325667 fps total: 259794 epoch: 42/500 frames: 2686976
+fps step: 418806 fps step and policy inference: 323330 fps total: 261114 epoch: 43/500 frames: 2752512
+fps step: 428039 fps step and policy inference: 329227 fps total: 262131 epoch: 44/500 frames: 2818048
+fps step: 441236 fps step and policy inference: 336754 fps total: 267196 epoch: 45/500 frames: 2883584
+fps step: 427816 fps step and policy inference: 328461 fps total: 264203 epoch: 46/500 frames: 2949120
+fps step: 435178 fps step and policy inference: 335015 fps total: 264923 epoch: 47/500 frames: 3014656
+fps step: 434549 fps step and policy inference: 332339 fps total: 264684 epoch: 48/500 frames: 3080192
+fps step: 429153 fps step and policy inference: 328847 fps total: 262004 epoch: 49/500 frames: 3145728
+fps step: 433697 fps step and policy inference: 330704 fps total: 265015 epoch: 50/500 frames: 3211264
+fps step: 456571 fps step and policy inference: 348467 fps total: 278012 epoch: 51/500 frames: 3276800
+fps step: 499055 fps step and policy inference: 378058 fps total: 301496 epoch: 52/500 frames: 3342336
+Traceback (most recent call last):
+  File "/home/changyb/zhougb/projects/eureka_new/eureka/../isaacgymenvs/isaacgymenvs/train.py", line 214, in <module>
+    launch_rlg_hydra()
+  File "/home/changyb/anaconda3/envs/zgb-eureka/lib/python3.8/site-packages/hydra/main.py", line 94, in decorated_main
+    _run_hydra(
+  File "/home/changyb/anaconda3/envs/zgb-eureka/lib/python3.8/site-packages/hydra/_internal/utils.py", line 394, in _run_hydra
+    _run_app(
+  File "/home/changyb/anaconda3/envs/zgb-eureka/lib/python3.8/site-packages/hydra/_internal/utils.py", line 457, in _run_app
+    run_and_report(
+  File "/home/changyb/anaconda3/envs/zgb-eureka/lib/python3.8/site-packages/hydra/_internal/utils.py", line 220, in run_and_report
+    return func()
+  File "/home/changyb/anaconda3/envs/zgb-eureka/lib/python3.8/site-packages/hydra/_internal/utils.py", line 458, in <lambda>
+    lambda: hydra.run(
+  File "/home/changyb/anaconda3/envs/zgb-eureka/lib/python3.8/site-packages/hydra/_internal/hydra.py", line 119, in run
+    ret = run_job(
+  File "/home/changyb/anaconda3/envs/zgb-eureka/lib/python3.8/site-packages/hydra/core/utils.py", line 186, in run_job
+    ret.return_value = task_function(task_cfg)
+  File "/home/changyb/zhougb/projects/eureka_new/eureka/../isaacgymenvs/isaacgymenvs/train.py", line 203, in launch_rlg_hydra
+    statistics = runner.run({
+  File "/home/changyb/zhougb/projects/eureka_new/rl_games/rl_games/torch_runner.py", line 124, in run
+    self.run_train(args)
+  File "/home/changyb/zhougb/projects/eureka_new/rl_games/rl_games/torch_runner.py", line 101, in run_train
+    self.agent.train()
+  File "/home/changyb/zhougb/projects/eureka_new/rl_games/rl_games/common/a2c_common.py", line 1251, in train
+    step_time, play_time, update_time, sum_time, a_losses, c_losses, b_losses, entropies, kls, last_lr, lr_mul = self.train_epoch()
+  File "/home/changyb/zhougb/projects/eureka_new/rl_games/rl_games/common/a2c_common.py", line 1115, in train_epoch
+    batch_dict = self.play_steps()
+  File "/home/changyb/zhougb/projects/eureka_new/rl_games/rl_games/common/a2c_common.py", line 686, in play_steps
+    self.obs, rewards, self.dones, infos = self.env_step(res_dict['actions'])
+  File "/home/changyb/zhougb/projects/eureka_new/rl_games/rl_games/common/a2c_common.py", line 504, in env_step
+    obs, rewards, dones, infos = self.vec_env.step(actions)
+  File "/home/changyb/zhougb/projects/eureka_new/isaacgymenvs/isaacgymenvs/utils/rlgames_utils.py", line 256, in step
+    return  self.env.step(actions)
+  File "/home/changyb/zhougb/projects/eureka_new/isaacgymenvs/isaacgymenvs/tasks/base/vec_task.py", line 348, in step
+    self.gym.simulate(self.sim)
+KeyboardInterrupt

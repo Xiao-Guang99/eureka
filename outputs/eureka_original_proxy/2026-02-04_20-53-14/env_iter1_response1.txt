@@ -1,0 +1,307 @@
+Importing module 'gym_38' (/home/changyb/zhougb/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /home/changyb/zhougb/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 2.0.0+cu117
+Device count 1
+/home/changyb/zhougb/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /home/changyb/.cache/torch_extensions/py38_cu117 as PyTorch extensions root...
+Emitting ninja build file /home/changyb/.cache/torch_extensions/py38_cu117/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module gymtorch...
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+2026-02-04 20:58:06,522 - INFO - logger - logger initialized
+<unknown>:3: DeprecationWarning: invalid escape sequence \*
+Error: FBX library failed to load - importing FBX data will not succeed. Message: No module named 'fbx'
+FBX tools must be installed from https://help.autodesk.com/view/FBX/2020/ENU/?guid=FBX_Developer_Help_scripting_with_python_fbx_installing_python_fbx_html
+/home/changyb/zhougb/projects/eureka_new/eureka/../isaacgymenvs/isaacgymenvs/train.py:75: UserWarning: 
+The version_base parameter is not specified.
+Please specify a compatability version level, or None.
+Will assume defaults for version 1.1
+  @hydra.main(config_name="config", config_path="./cfg")
+/home/changyb/anaconda3/envs/zgb-eureka/lib/python3.8/site-packages/hydra/_internal/defaults_list.py:415: UserWarning: In config: Invalid overriding of hydra/job_logging:
+Default list overrides requires 'override' keyword.
+See https://hydra.cc/docs/1.2/upgrades/1.0_to_1.1/defaults_list_override for more information.
+
+  deprecation_warning(msg)
+/home/changyb/anaconda3/envs/zgb-eureka/lib/python3.8/site-packages/hydra/_internal/hydra.py:119: UserWarning: Future Hydra versions will no longer change working directory at job runtime by default.
+See https://hydra.cc/docs/1.2/upgrades/1.1_to_1.2/changes_to_job_working_dir/ for more information.
+  ret = run_job(
+/home/changyb/anaconda3/envs/zgb-eureka/lib/python3.8/site-packages/torch/utils/tensorboard/__init__.py:4: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if not hasattr(tensorboard, "__version__") or LooseVersion(
+Setting seed: 42
+Network Directory: /home/changyb/zhougb/projects/eureka_new/eureka/outputs/eureka_original_proxy/2026-02-04_20-53-14/policy-2026-02-04_20-58-07/runs/ShadowHandGPT-2026-02-04_20-58-07/nn
+Tensorboard Directory: /home/changyb/zhougb/projects/eureka_new/eureka/outputs/eureka_original_proxy/2026-02-04_20-53-14/policy-2026-02-04_20-58-07/runs/ShadowHandGPT-2026-02-04_20-58-07/summaries
+self.seed = 42
+Started to train
+Obs type: full_state
+/home/changyb/anaconda3/envs/zgb-eureka/lib/python3.8/site-packages/gym/spaces/box.py:84: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  logger.warn(f"Box bound precision lowered by casting to {self.dtype}")
+[Warning] [carb.gym.plugin] useGpu is set, forcing single scene (0 subscenes)
+Not connected to PVD
++++ Using GPU PhysX
+Physics Engine: PhysX
+Physics Device: cuda:0
+GPU Pipeline: enabled
+/home/changyb/zhougb/projects/eureka_new/isaacgymenvs/isaacgymenvs/tasks/shadow_handgpt.py:211: DeprecationWarning: an integer is required (got type isaacgym._bindings.linux-x86_64.gym_38.DofDriveMode).  Implicit conversion to integers using __int__ is deprecated, and may be removed in a future version of Python.
+  asset_options.default_dof_drive_mode = gymapi.DOF_MODE_NONE
+JointSpec type free not yet supported!
+JointSpec type free not yet supported!
+JointSpec type free not yet supported!
+[Error] [carb.gym.plugin] *** Could not create contact graph to compute collision filters! Are contacts specified properly?
+
+JointSpec type free not yet supported!
+JointSpec type free not yet supported!
+[Error] [carb.gym.plugin] *** Could not create contact graph to compute collision filters! Are contacts specified properly?
+
+Box(-1.0, 1.0, (20,), float32) Box(-inf, inf, (211,), float32)
+current training device: cuda:0
+build mlp: 211
+RunningMeanStd:  (1,)
+RunningMeanStd:  (211,)
+fps step: 60930 fps step and policy inference: 52520 fps total: 49596 epoch: 1/200 frames: 0
+fps step: 197643 fps step and policy inference: 190400 fps total: 161384 epoch: 2/200 frames: 131072
+fps step: 211536 fps step and policy inference: 204632 fps total: 173492 epoch: 3/200 frames: 262144
+fps step: 202104 fps step and policy inference: 195179 fps total: 169498 epoch: 4/200 frames: 393216
+fps step: 224852 fps step and policy inference: 217079 fps total: 180511 epoch: 5/200 frames: 524288
+fps step: 224845 fps step and policy inference: 214894 fps total: 176900 epoch: 6/200 frames: 655360
+fps step: 224731 fps step and policy inference: 215754 fps total: 181964 epoch: 7/200 frames: 786432
+fps step: 222916 fps step and policy inference: 213448 fps total: 173593 epoch: 8/200 frames: 917504
+fps step: 217153 fps step and policy inference: 207984 fps total: 170482 epoch: 9/200 frames: 1048576
+fps step: 220189 fps step and policy inference: 211607 fps total: 174526 epoch: 10/200 frames: 1179648
+fps step: 225826 fps step and policy inference: 216891 fps total: 182422 epoch: 11/200 frames: 1310720
+fps step: 221422 fps step and policy inference: 213079 fps total: 174815 epoch: 12/200 frames: 1441792
+fps step: 225072 fps step and policy inference: 215685 fps total: 178547 epoch: 13/200 frames: 1572864
+fps step: 230836 fps step and policy inference: 221324 fps total: 178595 epoch: 14/200 frames: 1703936
+fps step: 236669 fps step and policy inference: 227202 fps total: 189910 epoch: 15/200 frames: 1835008
+fps step: 233210 fps step and policy inference: 222819 fps total: 181126 epoch: 16/200 frames: 1966080
+fps step: 218539 fps step and policy inference: 210173 fps total: 177002 epoch: 17/200 frames: 2097152
+fps step: 226834 fps step and policy inference: 217619 fps total: 184122 epoch: 18/200 frames: 2228224
+fps step: 224551 fps step and policy inference: 216209 fps total: 179578 epoch: 19/200 frames: 2359296
+fps step: 218906 fps step and policy inference: 211573 fps total: 179334 epoch: 20/200 frames: 2490368
+fps step: 254405 fps step and policy inference: 245024 fps total: 196377 epoch: 21/200 frames: 2621440
+fps step: 226469 fps step and policy inference: 217546 fps total: 176996 epoch: 22/200 frames: 2752512
+fps step: 228825 fps step and policy inference: 220223 fps total: 181709 epoch: 23/200 frames: 2883584
+fps step: 225399 fps step and policy inference: 215757 fps total: 179146 epoch: 24/200 frames: 3014656
+fps step: 223650 fps step and policy inference: 215042 fps total: 179355 epoch: 25/200 frames: 3145728
+fps step: 224057 fps step and policy inference: 215444 fps total: 176721 epoch: 26/200 frames: 3276800
+fps step: 217731 fps step and policy inference: 208972 fps total: 171818 epoch: 27/200 frames: 3407872
+fps step: 220152 fps step and policy inference: 211482 fps total: 174753 epoch: 28/200 frames: 3538944
+fps step: 240784 fps step and policy inference: 231137 fps total: 189245 epoch: 29/200 frames: 3670016
+fps step: 238106 fps step and policy inference: 228028 fps total: 186806 epoch: 30/200 frames: 3801088
+fps step: 248611 fps step and policy inference: 238698 fps total: 196151 epoch: 31/200 frames: 3932160
+fps step: 215111 fps step and policy inference: 204755 fps total: 165020 epoch: 32/200 frames: 4063232
+fps step: 201004 fps step and policy inference: 192861 fps total: 157888 epoch: 33/200 frames: 4194304
+fps step: 190129 fps step and policy inference: 183279 fps total: 154915 epoch: 34/200 frames: 4325376
+fps step: 193163 fps step and policy inference: 185682 fps total: 153918 epoch: 35/200 frames: 4456448
+fps step: 197737 fps step and policy inference: 190178 fps total: 158030 epoch: 36/200 frames: 4587520
+fps step: 199291 fps step and policy inference: 191369 fps total: 161030 epoch: 37/200 frames: 4718592
+fps step: 198764 fps step and policy inference: 190920 fps total: 158503 epoch: 38/200 frames: 4849664
+fps step: 191916 fps step and policy inference: 183970 fps total: 153537 epoch: 39/200 frames: 4980736
+fps step: 200999 fps step and policy inference: 192919 fps total: 159479 epoch: 40/200 frames: 5111808
+fps step: 198430 fps step and policy inference: 190756 fps total: 156976 epoch: 41/200 frames: 5242880
+fps step: 189787 fps step and policy inference: 182401 fps total: 151024 epoch: 42/200 frames: 5373952
+fps step: 185114 fps step and policy inference: 177977 fps total: 149802 epoch: 43/200 frames: 5505024
+fps step: 191121 fps step and policy inference: 182959 fps total: 151004 epoch: 44/200 frames: 5636096
+fps step: 185858 fps step and policy inference: 178348 fps total: 148702 epoch: 45/200 frames: 5767168
+fps step: 186564 fps step and policy inference: 179264 fps total: 148630 epoch: 46/200 frames: 5898240
+fps step: 205680 fps step and policy inference: 196955 fps total: 161888 epoch: 47/200 frames: 6029312
+fps step: 203633 fps step and policy inference: 194661 fps total: 160273 epoch: 48/200 frames: 6160384
+fps step: 212407 fps step and policy inference: 204081 fps total: 167183 epoch: 49/200 frames: 6291456
+fps step: 195349 fps step and policy inference: 187158 fps total: 155711 epoch: 50/200 frames: 6422528
+fps step: 187683 fps step and policy inference: 180057 fps total: 150230 epoch: 51/200 frames: 6553600
+fps step: 192585 fps step and policy inference: 184226 fps total: 153698 epoch: 52/200 frames: 6684672
+fps step: 195645 fps step and policy inference: 188584 fps total: 158558 epoch: 53/200 frames: 6815744
+fps step: 181516 fps step and policy inference: 175642 fps total: 148800 epoch: 54/200 frames: 6946816
+fps step: 177417 fps step and policy inference: 171327 fps total: 143050 epoch: 55/200 frames: 7077888
+fps step: 188359 fps step and policy inference: 181158 fps total: 149747 epoch: 56/200 frames: 7208960
+fps step: 188571 fps step and policy inference: 181463 fps total: 151290 epoch: 57/200 frames: 7340032
+fps step: 182093 fps step and policy inference: 175385 fps total: 145283 epoch: 58/200 frames: 7471104
+fps step: 186167 fps step and policy inference: 178908 fps total: 152180 epoch: 59/200 frames: 7602176
+fps step: 194016 fps step and policy inference: 186505 fps total: 153938 epoch: 60/200 frames: 7733248
+fps step: 207320 fps step and policy inference: 198883 fps total: 160629 epoch: 61/200 frames: 7864320
+fps step: 198648 fps step and policy inference: 189849 fps total: 154615 epoch: 62/200 frames: 7995392
+fps step: 192306 fps step and policy inference: 184420 fps total: 150989 epoch: 63/200 frames: 8126464
+fps step: 196661 fps step and policy inference: 189482 fps total: 153773 epoch: 64/200 frames: 8257536
+fps step: 187024 fps step and policy inference: 179794 fps total: 147796 epoch: 65/200 frames: 8388608
+fps step: 189799 fps step and policy inference: 181959 fps total: 149441 epoch: 66/200 frames: 8519680
+fps step: 207913 fps step and policy inference: 197949 fps total: 160470 epoch: 67/200 frames: 8650752
+fps step: 180434 fps step and policy inference: 172218 fps total: 142751 epoch: 68/200 frames: 8781824
+fps step: 195840 fps step and policy inference: 187662 fps total: 154779 epoch: 69/200 frames: 8912896
+fps step: 192152 fps step and policy inference: 184564 fps total: 153218 epoch: 70/200 frames: 9043968
+fps step: 185618 fps step and policy inference: 178208 fps total: 148620 epoch: 71/200 frames: 9175040
+fps step: 189738 fps step and policy inference: 181768 fps total: 151003 epoch: 72/200 frames: 9306112
+fps step: 219613 fps step and policy inference: 210097 fps total: 166596 epoch: 73/200 frames: 9437184
+fps step: 211093 fps step and policy inference: 202371 fps total: 163168 epoch: 74/200 frames: 9568256
+fps step: 199768 fps step and policy inference: 190874 fps total: 154248 epoch: 75/200 frames: 9699328
+fps step: 191310 fps step and policy inference: 183489 fps total: 149068 epoch: 76/200 frames: 9830400
+fps step: 182277 fps step and policy inference: 175220 fps total: 144570 epoch: 77/200 frames: 9961472
+fps step: 183213 fps step and policy inference: 175999 fps total: 145716 epoch: 78/200 frames: 10092544
+fps step: 188342 fps step and policy inference: 182251 fps total: 153251 epoch: 79/200 frames: 10223616
+fps step: 181154 fps step and policy inference: 173973 fps total: 146486 epoch: 80/200 frames: 10354688
+fps step: 189391 fps step and policy inference: 182053 fps total: 152801 epoch: 81/200 frames: 10485760
+fps step: 184921 fps step and policy inference: 177654 fps total: 148696 epoch: 82/200 frames: 10616832
+fps step: 188106 fps step and policy inference: 181458 fps total: 152947 epoch: 83/200 frames: 10747904
+fps step: 185916 fps step and policy inference: 179583 fps total: 151559 epoch: 84/200 frames: 10878976
+fps step: 197204 fps step and policy inference: 189501 fps total: 159104 epoch: 85/200 frames: 11010048
+fps step: 191349 fps step and policy inference: 184489 fps total: 154819 epoch: 86/200 frames: 11141120
+fps step: 184751 fps step and policy inference: 178124 fps total: 150842 epoch: 87/200 frames: 11272192
+fps step: 193781 fps step and policy inference: 186212 fps total: 155412 epoch: 88/200 frames: 11403264
+fps step: 187487 fps step and policy inference: 180590 fps total: 152639 epoch: 89/200 frames: 11534336
+fps step: 205209 fps step and policy inference: 197888 fps total: 162330 epoch: 90/200 frames: 11665408
+fps step: 179334 fps step and policy inference: 172467 fps total: 144274 epoch: 91/200 frames: 11796480
+fps step: 185048 fps step and policy inference: 177800 fps total: 149056 epoch: 92/200 frames: 11927552
+fps step: 193900 fps step and policy inference: 185495 fps total: 155697 epoch: 93/200 frames: 12058624
+fps step: 196934 fps step and policy inference: 188763 fps total: 156612 epoch: 94/200 frames: 12189696
+fps step: 188049 fps step and policy inference: 180624 fps total: 150074 epoch: 95/200 frames: 12320768
+fps step: 198892 fps step and policy inference: 190989 fps total: 155596 epoch: 96/200 frames: 12451840
+fps step: 185471 fps step and policy inference: 178503 fps total: 148556 epoch: 97/200 frames: 12582912
+fps step: 184676 fps step and policy inference: 177182 fps total: 147170 epoch: 98/200 frames: 12713984
+fps step: 187479 fps step and policy inference: 180266 fps total: 151214 epoch: 99/200 frames: 12845056
+fps step: 201045 fps step and policy inference: 192890 fps total: 159580 epoch: 100/200 frames: 12976128
+saving next best successes:  0.083660364
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 188817 fps step and policy inference: 181506 fps total: 148880 epoch: 101/200 frames: 13107200
+saving next best successes:  0.090364024
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 186113 fps step and policy inference: 180037 fps total: 147699 epoch: 102/200 frames: 13238272
+saving next best successes:  0.10098037
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 193088 fps step and policy inference: 184759 fps total: 148960 epoch: 103/200 frames: 13369344
+saving next best successes:  0.11428504
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 192794 fps step and policy inference: 185150 fps total: 151530 epoch: 104/200 frames: 13500416
+saving next best successes:  0.11959679
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 199241 fps step and policy inference: 190346 fps total: 155992 epoch: 105/200 frames: 13631488
+saving next best successes:  0.13614479
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 189223 fps step and policy inference: 182307 fps total: 148427 epoch: 106/200 frames: 13762560
+fps step: 198294 fps step and policy inference: 190408 fps total: 153198 epoch: 107/200 frames: 13893632
+fps step: 171822 fps step and policy inference: 166370 fps total: 137303 epoch: 108/200 frames: 14024704
+fps step: 172982 fps step and policy inference: 166660 fps total: 136619 epoch: 109/200 frames: 14155776
+fps step: 173271 fps step and policy inference: 167096 fps total: 137317 epoch: 110/200 frames: 14286848
+fps step: 175084 fps step and policy inference: 169614 fps total: 139247 epoch: 111/200 frames: 14417920
+saving next best successes:  0.14216977
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 184705 fps step and policy inference: 178865 fps total: 144480 epoch: 112/200 frames: 14548992
+saving next best successes:  0.15943876
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 186933 fps step and policy inference: 179835 fps total: 148596 epoch: 113/200 frames: 14680064
+fps step: 193195 fps step and policy inference: 185310 fps total: 151213 epoch: 114/200 frames: 14811136
+saving next best successes:  0.18375266
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 181502 fps step and policy inference: 174064 fps total: 145475 epoch: 115/200 frames: 14942208
+fps step: 184843 fps step and policy inference: 177565 fps total: 147238 epoch: 116/200 frames: 15073280
+fps step: 188943 fps step and policy inference: 181257 fps total: 149777 epoch: 117/200 frames: 15204352
+saving next best successes:  0.21374407
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 183249 fps step and policy inference: 174611 fps total: 146591 epoch: 118/200 frames: 15335424
+fps step: 183040 fps step and policy inference: 176474 fps total: 146841 epoch: 119/200 frames: 15466496
+fps step: 181065 fps step and policy inference: 173272 fps total: 144866 epoch: 120/200 frames: 15597568
+fps step: 203873 fps step and policy inference: 195066 fps total: 159928 epoch: 121/200 frames: 15728640
+fps step: 193105 fps step and policy inference: 185566 fps total: 155414 epoch: 122/200 frames: 15859712
+fps step: 193177 fps step and policy inference: 185618 fps total: 155165 epoch: 123/200 frames: 15990784
+fps step: 176133 fps step and policy inference: 169715 fps total: 142119 epoch: 124/200 frames: 16121856
+fps step: 192794 fps step and policy inference: 184473 fps total: 152645 epoch: 125/200 frames: 16252928
+fps step: 181561 fps step and policy inference: 174588 fps total: 146355 epoch: 126/200 frames: 16384000
+fps step: 195833 fps step and policy inference: 187935 fps total: 157389 epoch: 127/200 frames: 16515072
+fps step: 180762 fps step and policy inference: 174211 fps total: 146257 epoch: 128/200 frames: 16646144
+fps step: 188235 fps step and policy inference: 181135 fps total: 150361 epoch: 129/200 frames: 16777216
+fps step: 185563 fps step and policy inference: 179407 fps total: 150512 epoch: 130/200 frames: 16908288
+fps step: 180520 fps step and policy inference: 173997 fps total: 145479 epoch: 131/200 frames: 17039360
+fps step: 190192 fps step and policy inference: 181936 fps total: 150957 epoch: 132/200 frames: 17170432
+fps step: 177233 fps step and policy inference: 170576 fps total: 141926 epoch: 133/200 frames: 17301504
+fps step: 185986 fps step and policy inference: 179068 fps total: 148163 epoch: 134/200 frames: 17432576
+fps step: 185126 fps step and policy inference: 178192 fps total: 148731 epoch: 135/200 frames: 17563648
+fps step: 203497 fps step and policy inference: 194634 fps total: 161405 epoch: 136/200 frames: 17694720
+fps step: 198024 fps step and policy inference: 189748 fps total: 156346 epoch: 137/200 frames: 17825792
+fps step: 195468 fps step and policy inference: 187002 fps total: 154624 epoch: 138/200 frames: 17956864
+saving next best successes:  0.22440374
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 195978 fps step and policy inference: 187964 fps total: 157176 epoch: 139/200 frames: 18087936
+fps step: 194887 fps step and policy inference: 186624 fps total: 154736 epoch: 140/200 frames: 18219008
+fps step: 192213 fps step and policy inference: 184855 fps total: 152689 epoch: 141/200 frames: 18350080
+fps step: 182367 fps step and policy inference: 175175 fps total: 147471 epoch: 142/200 frames: 18481152
+fps step: 190413 fps step and policy inference: 183170 fps total: 151132 epoch: 143/200 frames: 18612224
+fps step: 181292 fps step and policy inference: 175083 fps total: 146397 epoch: 144/200 frames: 18743296
+fps step: 183754 fps step and policy inference: 176636 fps total: 147700 epoch: 145/200 frames: 18874368
+saving next best successes:  0.22755376
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 193540 fps step and policy inference: 185568 fps total: 154291 epoch: 146/200 frames: 19005440
+fps step: 176856 fps step and policy inference: 170099 fps total: 142816 epoch: 147/200 frames: 19136512
+fps step: 198904 fps step and policy inference: 190195 fps total: 156097 epoch: 148/200 frames: 19267584
+fps step: 197120 fps step and policy inference: 188759 fps total: 155115 epoch: 149/200 frames: 19398656
+saving next best successes:  0.24219729
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 182944 fps step and policy inference: 176530 fps total: 144107 epoch: 150/200 frames: 19529728
+fps step: 193145 fps step and policy inference: 185396 fps total: 151664 epoch: 151/200 frames: 19660800
+fps step: 195165 fps step and policy inference: 187801 fps total: 151796 epoch: 152/200 frames: 19791872
+fps step: 195566 fps step and policy inference: 186595 fps total: 151500 epoch: 153/200 frames: 19922944
+fps step: 176945 fps step and policy inference: 170361 fps total: 140937 epoch: 154/200 frames: 20054016
+fps step: 183452 fps step and policy inference: 176487 fps total: 145857 epoch: 155/200 frames: 20185088
+saving next best successes:  0.25369105
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 195388 fps step and policy inference: 187141 fps total: 153245 epoch: 156/200 frames: 20316160
+fps step: 197006 fps step and policy inference: 189074 fps total: 157150 epoch: 157/200 frames: 20447232
+saving next best successes:  0.2638933
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 208142 fps step and policy inference: 198591 fps total: 162889 epoch: 158/200 frames: 20578304
+fps step: 188530 fps step and policy inference: 180995 fps total: 149162 epoch: 159/200 frames: 20709376
+fps step: 201686 fps step and policy inference: 193833 fps total: 158232 epoch: 160/200 frames: 20840448
+fps step: 194161 fps step and policy inference: 186280 fps total: 153122 epoch: 161/200 frames: 20971520
+fps step: 190680 fps step and policy inference: 184746 fps total: 153173 epoch: 162/200 frames: 21102592
+fps step: 202011 fps step and policy inference: 192871 fps total: 156692 epoch: 163/200 frames: 21233664
+fps step: 186498 fps step and policy inference: 179663 fps total: 147681 epoch: 164/200 frames: 21364736
+saving next best successes:  0.3162131
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 203352 fps step and policy inference: 195135 fps total: 158882 epoch: 165/200 frames: 21495808
+fps step: 197002 fps step and policy inference: 188514 fps total: 154324 epoch: 166/200 frames: 21626880
+fps step: 206471 fps step and policy inference: 198177 fps total: 160202 epoch: 167/200 frames: 21757952
+fps step: 199343 fps step and policy inference: 191524 fps total: 156047 epoch: 168/200 frames: 21889024
+fps step: 186734 fps step and policy inference: 179087 fps total: 148096 epoch: 169/200 frames: 22020096
+fps step: 204277 fps step and policy inference: 194334 fps total: 158220 epoch: 170/200 frames: 22151168
+saving next best successes:  0.3167124
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 197375 fps step and policy inference: 189154 fps total: 157021 epoch: 171/200 frames: 22282240
+fps step: 204885 fps step and policy inference: 195540 fps total: 160953 epoch: 172/200 frames: 22413312
+fps step: 193792 fps step and policy inference: 185446 fps total: 152688 epoch: 173/200 frames: 22544384
+fps step: 189229 fps step and policy inference: 182006 fps total: 151957 epoch: 174/200 frames: 22675456
+fps step: 203462 fps step and policy inference: 195877 fps total: 160041 epoch: 175/200 frames: 22806528
+fps step: 206758 fps step and policy inference: 197240 fps total: 163935 epoch: 176/200 frames: 22937600
+fps step: 192329 fps step and policy inference: 184831 fps total: 153480 epoch: 177/200 frames: 23068672
+fps step: 201573 fps step and policy inference: 193400 fps total: 158407 epoch: 178/200 frames: 23199744
+fps step: 182816 fps step and policy inference: 176090 fps total: 144983 epoch: 179/200 frames: 23330816
+saving next best successes:  0.34302145
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 193358 fps step and policy inference: 184996 fps total: 152511 epoch: 180/200 frames: 23461888
+fps step: 194372 fps step and policy inference: 186556 fps total: 153991 epoch: 181/200 frames: 23592960
+fps step: 181687 fps step and policy inference: 174939 fps total: 146933 epoch: 182/200 frames: 23724032
+fps step: 206303 fps step and policy inference: 197887 fps total: 160000 epoch: 183/200 frames: 23855104
+fps step: 197459 fps step and policy inference: 189899 fps total: 155702 epoch: 184/200 frames: 23986176
+fps step: 191052 fps step and policy inference: 183726 fps total: 150954 epoch: 185/200 frames: 24117248
+saving next best successes:  0.35896087
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 183783 fps step and policy inference: 176914 fps total: 147270 epoch: 186/200 frames: 24248320
+saving next best successes:  0.39301053
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 196473 fps step and policy inference: 189673 fps total: 156986 epoch: 187/200 frames: 24379392
+fps step: 181520 fps step and policy inference: 174334 fps total: 144704 epoch: 188/200 frames: 24510464
+saving next best successes:  0.39922664
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/ShadowHandGPT.pth'
+fps step: 192920 fps step and policy inference: 186095 fps total: 153261 epoch: 189/200 frames: 24641536
+fps step: 191746 fps step and policy inference: 184856 fps total: 152865 epoch: 190/200 frames: 24772608
+fps step: 200724 fps step and policy inference: 193030 fps total: 158203 epoch: 191/200 frames: 24903680
+fps step: 191555 fps step and policy inference: 183887 fps total: 150722 epoch: 192/200 frames: 25034752
+fps step: 182121 fps step and policy inference: 176121 fps total: 148048 epoch: 193/200 frames: 25165824
+fps step: 196321 fps step and policy inference: 188310 fps total: 153858 epoch: 194/200 frames: 25296896
+fps step: 190193 fps step and policy inference: 182462 fps total: 149843 epoch: 195/200 frames: 25427968
+fps step: 191707 fps step and policy inference: 183717 fps total: 151762 epoch: 196/200 frames: 25559040
+fps step: 196337 fps step and policy inference: 188735 fps total: 155386 epoch: 197/200 frames: 25690112
+fps step: 199093 fps step and policy inference: 190578 fps total: 155731 epoch: 198/200 frames: 25821184
+fps step: 192848 fps step and policy inference: 185242 fps total: 153459 epoch: 199/200 frames: 25952256
+fps step: 195851 fps step and policy inference: 187656 fps total: 155994 epoch: 200/200 frames: 26083328
+=> saving checkpoint 'runs/ShadowHandGPT-2026-02-04_20-58-07/nn/last_ShadowHandGPT_ep_200.pth'
+MAX EPOCHS NUM!

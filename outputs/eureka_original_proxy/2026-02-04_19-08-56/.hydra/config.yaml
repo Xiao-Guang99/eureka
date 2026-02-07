@@ -1,0 +1,15 @@
+model: gpt-4o-mini
+temperature: 1.0
+suffix: GPT
+iteration: 3
+sample: 4
+max_iterations: 200
+num_eval: 5
+capture_video: false
+use_wandb: false
+wandb_username: ''
+wandb_project: ''
+env:
+  task: Ant
+  env_name: ant
+  description: to make the ant run forward as fast as possible
